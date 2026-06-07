@@ -1,0 +1,19 @@
+Artist: The Beatles
+Title: Abbey Road
+Track1: Come Together
+Track2: Something
+Track3: Maxwell's Silver Hammer
+Track4: Oh! Darling
+Track5: Octopus's Garden
+Track6: I Want You
+Track7: Here Comes The Sun
+Track8: Because
+Track9: You Never Give Me Your Money
+Track10: Sun King
+Track11: Mean Mr Mustard
+Track12: Polythene Pam
+Track13: She Came In Through The Bathroom Window
+Track14: Golden Slumbers
+Track15: Carry That Weight
+Track16: The End
+Track17: Her Majesty
